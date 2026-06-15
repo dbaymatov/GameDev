@@ -7,6 +7,7 @@ public abstract class HealthManager : MonoBehaviour
     public int health;
     public bool invincible = false;
     public SpriteRenderer sr;
+    public AudioSource audioSource;
     void Start()
     {
         sr = GetComponentInChildren<SpriteRenderer>();
@@ -14,6 +15,7 @@ public abstract class HealthManager : MonoBehaviour
     // Start is called before the first frame update
     public virtual void TakeDamage(int damage)
     {
+        audioSource.Play();
         if (!invincible)
         {
             health -= damage;

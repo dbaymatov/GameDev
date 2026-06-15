@@ -17,6 +17,11 @@ public class PlayerMovement2D : MonoBehaviour
     [SerializeField] float hitStrngth;
     [SerializeField] GameObject attackArea;
     [SerializeField] GameObject gameMenu;
+    public AudioSource audioSource;
+    public AudioSource audioSource1;
+    public AudioSource audioSource2;
+
+    public AudioClip footstepClip;
     bool moving;
     bool canMove;
     bool canAttack;
@@ -37,12 +42,12 @@ public class PlayerMovement2D : MonoBehaviour
         {
             if (gameMenu.activeSelf)
             {
-                Time.timeScale =1;
+                Time.timeScale = 1;
                 gameMenu.SetActive(false);
             }
             else
             {
-                Time.timeScale =0;
+                Time.timeScale = 0;
                 gameMenu.SetActive(true);
             }
 
@@ -57,10 +62,29 @@ public class PlayerMovement2D : MonoBehaviour
             lastPressedAxis = Axis.Horizontal;
         }
 
-        if (rb.velocity.magnitude > 0)
+        if (rb.velocity.magnitude > 0.1f) // Added a small threshold for controller/rigidbody drift
         {
-            SetAttackPoint();//updates the direction at which player attack zone is pointing
+            SetAttackPoint(); // Your existing logic
+
+            // If the audio isn't already playing, start playing it in a loop
+            if (!audioSource.isPlaying)
+            {
+                audioSource.clip = footstepClip;
+                audioSource.loop = true;
+                audioSource.Play();
+            }
         }
+        else
+        {
+            // If the player stops moving, stop the audio immediately
+            if (audioSource.isPlaying)
+            {
+                audioSource.Stop();
+            }
+        }
+
+
+
         ActivateAbilityController();
         MovementAnimationController();
     }
@@ -106,6 +130,7 @@ public class PlayerMovement2D : MonoBehaviour
         canAttack = false;
         canMove = false;
         animator.SetTrigger("Attack1");
+        audioSource1.Play();
 
         Collider2D[] hitEnemies = Physics2D.OverlapCircleAll(attackPoint.position, attackRange, enemyLayers);
         foreach (Collider2D enemy in hitEnemies)
@@ -137,6 +162,7 @@ public class PlayerMovement2D : MonoBehaviour
 
         Collider2D[] hitEnemies = Physics2D.OverlapCircleAll(transform.position, potionRange, enemyLayers);
         attackArea.SetActive(true);
+        audioSource2.Play();
         foreach (Collider2D enemy in hitEnemies)
         {
             if (enemy.isTrigger) continue;

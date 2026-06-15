@@ -10,8 +10,11 @@ public class ConditionalMsg : MonoBehaviour
         if (collision.CompareTag("Player"))
         {
             if (DialogueBoxController.Instance.cureCollected)
-                DialogueBoxController.Instance.reurnedToVillage =true;
+            {
+                DialogueBoxController.Instance.reurnedToVillage = true;
                 DialogueBoxController.Instance.UpdateText(msg);
+            }
+
         }
     }
 }
