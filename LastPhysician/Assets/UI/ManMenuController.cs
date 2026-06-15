@@ -16,5 +16,9 @@ public class ManMenuController : MonoBehaviour
     {
         SceneManager.LoadScene(sceneIndex);
     }
+    public void Quit()
+    {
+        Application.Quit();
+    }
 }
 

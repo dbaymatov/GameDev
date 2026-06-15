@@ -16,6 +16,7 @@ public class PlayerMovement2D : MonoBehaviour
     [SerializeField] int damage;
     [SerializeField] float hitStrngth;
     [SerializeField] GameObject attackArea;
+    [SerializeField] GameObject gameMenu;
     bool moving;
     bool canMove;
     bool canAttack;
@@ -32,7 +33,20 @@ public class PlayerMovement2D : MonoBehaviour
 
     void Update()
     {
+        if (Input.GetKeyDown(KeyCode.Escape))
+        {
+            if (gameMenu.activeSelf)
+            {
+                Time.timeScale =1;
+                gameMenu.SetActive(false);
+            }
+            else
+            {
+                Time.timeScale =0;
+                gameMenu.SetActive(true);
+            }
 
+        }
         //checks which axis pressed the last for movement
         if (Input.GetKeyDown(KeyCode.W) || Input.GetKeyDown(KeyCode.S) || Input.GetKeyDown(KeyCode.UpArrow) || Input.GetKeyDown(KeyCode.DownArrow))
         {

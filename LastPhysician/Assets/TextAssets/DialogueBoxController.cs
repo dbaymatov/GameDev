@@ -12,6 +12,7 @@ public class DialogueBoxController : MonoBehaviour
     [SerializeField] GameObject txtBox;
 
     public bool cureCollected = false;
+    public bool reurnedToVillage =false;
 
     private void Awake()
     {
@@ -36,6 +37,8 @@ public class DialogueBoxController : MonoBehaviour
     }
     public void DisableText()
     {
+        if(reurnedToVillage)
+            SceneManager.LoadScene(0);
         txtBox.SetActive(false);
         Time.timeScale = 1f;
         
