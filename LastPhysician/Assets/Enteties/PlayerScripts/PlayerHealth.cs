@@ -5,6 +5,7 @@ using UnityEngine.SceneManagement;
 
 public class PlayerHealth : HealthManager
 {
+    [SerializeField] HealthBarManager hp;
     // Start is called before the first frame update
     void Start()
     {
@@ -20,10 +21,12 @@ public class PlayerHealth : HealthManager
     public override void TakeDamage(int damage)
     {
         health -= damage;
+        hp.TakeDamage(damage);
+
         if (health < 1)
         {
-            int currentSceneIndex =SceneManager.GetActiveScene().buildIndex;
-            SceneManager.LoadScene(currentSceneIndex);        
+            int currentSceneIndex = SceneManager.GetActiveScene().buildIndex;
+            SceneManager.LoadScene(currentSceneIndex);
         }
         else
         {
