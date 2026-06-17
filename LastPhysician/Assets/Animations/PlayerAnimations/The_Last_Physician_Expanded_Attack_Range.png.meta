@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 109279159d52e3ef5b8e3eb44d1d9dcb
+guid: 131b26ec29c72dcd09efd7f4ba193594
 TextureImporter:
   internalIDToNameTable: []
   externalObjects: {}
@@ -72,7 +72,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -97,13 +97,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: The_Last_Physician_Double_Sized_0
+      name: The_Last_Physician_Expanded_Attack_Range_0
       rect:
         serializedVersion: 2
-        x: 4
-        y: 1056
-        width: 94
-        height: 96
+        x: 0
+        y: 704
+        width: 64
+        height: 64
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -111,20 +111,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f0de1b1f389b43a769bdd7c2d964776c
-      internalID: -1757679421
+      spriteID: 26aac8c40102f103c82fadae5b1f5908
+      internalID: -1431989725
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: The_Last_Physician_Double_Sized_1
+      name: The_Last_Physician_Expanded_Attack_Range_1
       rect:
         serializedVersion: 2
-        x: 98
-        y: 1056
-        width: 94
-        height: 96
+        x: 64
+        y: 704
+        width: 64
+        height: 64
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -132,20 +132,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9c210d8b1fc57f762b89695a33169a9d
-      internalID: -1216076739
+      spriteID: f748369a3ee25b06baaf2cd5f30b5f27
+      internalID: -667129216
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: The_Last_Physician_Double_Sized_2
+      name: The_Last_Physician_Expanded_Attack_Range_2
       rect:
         serializedVersion: 2
-        x: 4
-        y: 960
-        width: 94
-        height: 96
+        x: 0
+        y: 640
+        width: 64
+        height: 64
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -153,20 +153,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 59667d1ea8eba1c33b2e85d22deba6fb
-      internalID: -280397778
+      spriteID: 2628007c75e6b0e0f9cd05442a8ebfb9
+      internalID: -1330472324
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: The_Last_Physician_Double_Sized_3
+      name: The_Last_Physician_Expanded_Attack_Range_3
       rect:
         serializedVersion: 2
-        x: 98
-        y: 960
-        width: 94
-        height: 96
+        x: 64
+        y: 640
+        width: 64
+        height: 64
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -174,146 +174,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 46483d5eab894dc09aea376ebd0050c0
-      internalID: 730898984
+      spriteID: d2a7b2859aed70d02b9477fc6c61d8b8
+      internalID: -226965012
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: The_Last_Physician_Double_Sized_4
+      name: The_Last_Physician_Expanded_Attack_Range_4
       rect:
         serializedVersion: 2
-        x: 4
-        y: 864
-        width: 94
-        height: 96
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: b955c8578d2053dd1bbfa46abb43d628
-      internalID: 1138550105
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: The_Last_Physician_Double_Sized_5
-      rect:
-        serializedVersion: 2
-        x: 98
-        y: 864
-        width: 94
-        height: 96
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 0e98a55915a7c00e2948c611822af4af
-      internalID: 2134516491
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: The_Last_Physician_Double_Sized_6
-      rect:
-        serializedVersion: 2
-        x: 4
-        y: 768
-        width: 94
-        height: 96
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 8012b1bb8ca164836874d7d43e2f4aac
-      internalID: -1095898227
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: The_Last_Physician_Double_Sized_7
-      rect:
-        serializedVersion: 2
-        x: 98
-        y: 768
-        width: 94
-        height: 96
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: ed995d8a6564d40aea46ba7025db57ae
-      internalID: 1005602612
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: The_Last_Physician_Double_Sized_8
-      rect:
-        serializedVersion: 2
-        x: 4
-        y: 672
-        width: 94
-        height: 96
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: ba2da6ee6c64fd427a8dd08799565df3
-      internalID: 106525907
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: The_Last_Physician_Double_Sized_9
-      rect:
-        serializedVersion: 2
-        x: 98
-        y: 672
-        width: 94
-        height: 96
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      outline: []
-      physicsShape: []
-      tessellationDetail: 0
-      bones: []
-      spriteID: 2471297800895a953b9b97f48e4e41bd
-      internalID: 443350213
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: The_Last_Physician_Double_Sized_10
-      rect:
-        serializedVersion: 2
-        x: 4
+        x: 0
         y: 576
-        width: 94
-        height: 96
+        width: 64
+        height: 64
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -321,20 +195,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: fc0db2cc2d43b39b7a2b90b3ac226474
-      internalID: -1051153992
+      spriteID: 88fe47889ba95bbb4a86cfecb5c642d2
+      internalID: 1827236926
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: The_Last_Physician_Double_Sized_11
+      name: The_Last_Physician_Expanded_Attack_Range_5
       rect:
         serializedVersion: 2
-        x: 98
+        x: 64
         y: 576
-        width: 94
-        height: 96
+        width: 64
+        height: 64
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -342,20 +216,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 54f2975dc9c0485b18e0c63c4943a45b
-      internalID: 1996509964
+      spriteID: 8dec302037cf47511b906e8320cfea63
+      internalID: -47762908
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: The_Last_Physician_Double_Sized_12
+      name: The_Last_Physician_Expanded_Attack_Range_6
       rect:
         serializedVersion: 2
-        x: 4
-        y: 480
-        width: 94
-        height: 96
+        x: 0
+        y: 512
+        width: 64
+        height: 64
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -363,20 +237,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f762559a52f302c36a02d9f9519479b7
-      internalID: -941869299
+      spriteID: 10187ca2e4772e892ac434094ccfc41d
+      internalID: 615856197
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: The_Last_Physician_Double_Sized_13
+      name: The_Last_Physician_Expanded_Attack_Range_7
       rect:
         serializedVersion: 2
-        x: 98
-        y: 480
-        width: 94
-        height: 96
+        x: 64
+        y: 512
+        width: 64
+        height: 64
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -384,20 +258,62 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6cef1fb7a8f35164ebdb9f0355587e1f
-      internalID: 2069131223
+      spriteID: 560a597ced7e64c48a09ee6cdeef2f07
+      internalID: -1838540046
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: The_Last_Physician_Double_Sized_14
+      name: The_Last_Physician_Expanded_Attack_Range_8
       rect:
         serializedVersion: 2
-        x: 4
+        x: 0
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1eee0a16928d016f8130d3de48b2343
+      internalID: 1196918301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The_Last_Physician_Expanded_Attack_Range_9
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8ced129584ef5345887ed36098fdc67a
+      internalID: -209155647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The_Last_Physician_Expanded_Attack_Range_10
+      rect:
+        serializedVersion: 2
+        x: 0
         y: 384
-        width: 94
-        height: 96
+        width: 64
+        height: 64
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -405,20 +321,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 16254150624d21ae7909bf710127bfad
-      internalID: -1480629016
+      spriteID: 2328ce0f9d5e0db0c804a32e59b5b632
+      internalID: 1698903786
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: The_Last_Physician_Double_Sized_15
+      name: The_Last_Physician_Expanded_Attack_Range_11
       rect:
         serializedVersion: 2
-        x: 98
+        x: 64
         y: 384
-        width: 94
-        height: 96
+        width: 64
+        height: 64
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -426,20 +342,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 474bbdd7d0ce411009bb0aac62b3acbc
-      internalID: 1727386535
+      spriteID: 8d0b207bcc5707b3e8e6c7b074b22b27
+      internalID: 1519637861
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: The_Last_Physician_Double_Sized_16
+      name: The_Last_Physician_Expanded_Attack_Range_12
       rect:
         serializedVersion: 2
-        x: 4
-        y: 288
-        width: 94
-        height: 96
+        x: 0
+        y: 320
+        width: 64
+        height: 64
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -447,20 +363,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: f3e421b64d3b0cdc78de37204a5faf89
-      internalID: -636463448
+      spriteID: 9b1d490d27002f86cbd14108a66ff136
+      internalID: -844613567
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: The_Last_Physician_Double_Sized_17
+      name: The_Last_Physician_Expanded_Attack_Range_13
       rect:
         serializedVersion: 2
-        x: 98
-        y: 288
-        width: 94
-        height: 96
+        x: 64
+        y: 320
+        width: 64
+        height: 64
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -468,20 +384,62 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 233306169d276f9a5bfa6743a0b2e6b7
-      internalID: -402183408
+      spriteID: 9aaf07515e9997deb8484adc3f794915
+      internalID: -804580084
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: The_Last_Physician_Double_Sized_18
+      name: The_Last_Physician_Expanded_Attack_Range_14
       rect:
         serializedVersion: 2
-        x: 4
+        x: 0
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ada83a3caf59432eba5dd5b0c70f38ef
+      internalID: 1661859579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The_Last_Physician_Expanded_Attack_Range_15
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2049a126aa94776ea9e3628e09e2836
+      internalID: -1426141118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The_Last_Physician_Expanded_Attack_Range_16
+      rect:
+        serializedVersion: 2
+        x: 0
         y: 192
-        width: 94
-        height: 96
+        width: 64
+        height: 64
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -489,20 +447,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 6fe77fb1be7ad8108a9a5008954f93a8
-      internalID: 469540028
+      spriteID: 27d61480677632bc5adc49650e49a222
+      internalID: 1250822005
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: The_Last_Physician_Double_Sized_19
+      name: The_Last_Physician_Expanded_Attack_Range_17
       rect:
         serializedVersion: 2
-        x: 98
+        x: 64
         y: 192
-        width: 94
-        height: 96
+        width: 64
+        height: 64
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -510,20 +468,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 62b299a2163674648aec6abe974787ea
-      internalID: -1057786218
+      spriteID: a2743012bac8bc1f29e82c10e9799377
+      internalID: -1249714267
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: The_Last_Physician_Double_Sized_20
+      name: The_Last_Physician_Expanded_Attack_Range_18
       rect:
         serializedVersion: 2
-        x: 4
-        y: 96
-        width: 94
-        height: 96
+        x: 0
+        y: 128
+        width: 64
+        height: 64
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -531,20 +489,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: b8abb5d4a248a703389d27de8a3a4c08
-      internalID: -983419054
+      spriteID: 444b83c4cb7cb31e7917a94fd3d84af4
+      internalID: -1480978418
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: The_Last_Physician_Double_Sized_21
+      name: The_Last_Physician_Expanded_Attack_Range_19
       rect:
         serializedVersion: 2
-        x: 98
-        y: 96
-        width: 94
-        height: 96
+        x: 64
+        y: 128
+        width: 64
+        height: 64
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -552,20 +510,62 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9dedbd01c335464f2b033af8d0b1fda2
-      internalID: -386403610
+      spriteID: 91a87b6c453be89fbb579bed476cf15b
+      internalID: -631003558
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: The_Last_Physician_Double_Sized_22
+      name: The_Last_Physician_Expanded_Attack_Range_20
       rect:
         serializedVersion: 2
-        x: 4
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c85728fcb3b6a134e88d9165fd89e7d1
+      internalID: 1215389742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The_Last_Physician_Expanded_Attack_Range_21
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e0ac81c0584f515d933e19c142ff402
+      internalID: -247940115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The_Last_Physician_Expanded_Attack_Range_22
+      rect:
+        serializedVersion: 2
+        x: 0
         y: 0
-        width: 94
-        height: 96
+        width: 64
+        height: 64
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -573,20 +573,20 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 9952c34e19777123187f7a4ab2792767
-      internalID: -933598678
+      spriteID: 94590648d5056df21ae0e6717fb2ce84
+      internalID: 1287209378
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: The_Last_Physician_Double_Sized_23
+      name: The_Last_Physician_Expanded_Attack_Range_23
       rect:
         serializedVersion: 2
-        x: 98
+        x: 64
         y: 0
-        width: 94
-        height: 96
+        width: 64
+        height: 64
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -594,8 +594,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: 0
       bones: []
-      spriteID: 1946763739e354af5a7c7c1693fcee38
-      internalID: 614700686
+      spriteID: e7536a8cf80cf655587d31233a1f98b1
+      internalID: -867654349
       vertices: []
       indices: 
       edges: []
@@ -611,30 +611,30 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     nameFileIdTable:
-      The_Last_Physician_Double_Sized_0: -1757679421
-      The_Last_Physician_Double_Sized_1: -1216076739
-      The_Last_Physician_Double_Sized_10: -1051153992
-      The_Last_Physician_Double_Sized_11: 1996509964
-      The_Last_Physician_Double_Sized_12: -941869299
-      The_Last_Physician_Double_Sized_13: 2069131223
-      The_Last_Physician_Double_Sized_14: -1480629016
-      The_Last_Physician_Double_Sized_15: 1727386535
-      The_Last_Physician_Double_Sized_16: -636463448
-      The_Last_Physician_Double_Sized_17: -402183408
-      The_Last_Physician_Double_Sized_18: 469540028
-      The_Last_Physician_Double_Sized_19: -1057786218
-      The_Last_Physician_Double_Sized_2: -280397778
-      The_Last_Physician_Double_Sized_20: -983419054
-      The_Last_Physician_Double_Sized_21: -386403610
-      The_Last_Physician_Double_Sized_22: -933598678
-      The_Last_Physician_Double_Sized_23: 614700686
-      The_Last_Physician_Double_Sized_3: 730898984
-      The_Last_Physician_Double_Sized_4: 1138550105
-      The_Last_Physician_Double_Sized_5: 2134516491
-      The_Last_Physician_Double_Sized_6: -1095898227
-      The_Last_Physician_Double_Sized_7: 1005602612
-      The_Last_Physician_Double_Sized_8: 106525907
-      The_Last_Physician_Double_Sized_9: 443350213
+      The_Last_Physician_Expanded_Attack_Range_0: -1431989725
+      The_Last_Physician_Expanded_Attack_Range_1: -667129216
+      The_Last_Physician_Expanded_Attack_Range_10: 1698903786
+      The_Last_Physician_Expanded_Attack_Range_11: 1519637861
+      The_Last_Physician_Expanded_Attack_Range_12: -844613567
+      The_Last_Physician_Expanded_Attack_Range_13: -804580084
+      The_Last_Physician_Expanded_Attack_Range_14: 1661859579
+      The_Last_Physician_Expanded_Attack_Range_15: -1426141118
+      The_Last_Physician_Expanded_Attack_Range_16: 1250822005
+      The_Last_Physician_Expanded_Attack_Range_17: -1249714267
+      The_Last_Physician_Expanded_Attack_Range_18: -1480978418
+      The_Last_Physician_Expanded_Attack_Range_19: -631003558
+      The_Last_Physician_Expanded_Attack_Range_2: -1330472324
+      The_Last_Physician_Expanded_Attack_Range_20: 1215389742
+      The_Last_Physician_Expanded_Attack_Range_21: -247940115
+      The_Last_Physician_Expanded_Attack_Range_22: 1287209378
+      The_Last_Physician_Expanded_Attack_Range_23: -867654349
+      The_Last_Physician_Expanded_Attack_Range_3: -226965012
+      The_Last_Physician_Expanded_Attack_Range_4: 1827236926
+      The_Last_Physician_Expanded_Attack_Range_5: -47762908
+      The_Last_Physician_Expanded_Attack_Range_6: 615856197
+      The_Last_Physician_Expanded_Attack_Range_7: -1838540046
+      The_Last_Physician_Expanded_Attack_Range_8: 1196918301
+      The_Last_Physician_Expanded_Attack_Range_9: -209155647
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

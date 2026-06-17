@@ -26,7 +26,7 @@ public class DialogueBoxController : MonoBehaviour
     }
     public void Start()
     {
-        UpdateText("Save The Child");
+        UpdateText("I must save my son, no matter what it takes even if I have to find a cure in this plague ridden world");
     }
     // Start is called before the first frame update
     public void UpdateText(string msg)

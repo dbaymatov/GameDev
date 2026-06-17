@@ -1,9 +1,11 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.EventSystems;
+using TMPro;
 
 public class PlayerMovement2D : MonoBehaviour
 {
+    [SerializeField] int potionAmount;
     [SerializeField] float acceleration;
     [SerializeField] float maxSpeed;
     [SerializeField] Rigidbody2D rb;
@@ -17,6 +19,7 @@ public class PlayerMovement2D : MonoBehaviour
     [SerializeField] float hitStrngth;
     [SerializeField] GameObject attackArea;
     [SerializeField] GameObject gameMenu;
+    [SerializeField] TMP_Text potionDisplay;
     public AudioSource audioSource;
     public AudioSource audioSource1;
     public AudioSource audioSource2;
@@ -33,7 +36,7 @@ public class PlayerMovement2D : MonoBehaviour
     void Start()
     {
         canMove = canAttack = true;
-
+        potionDisplay.text = "x " + potionAmount;
     }
 
     void Update()
@@ -117,8 +120,10 @@ public class PlayerMovement2D : MonoBehaviour
         }
 
         //throw potion
-        if (Input.GetKeyDown(KeyCode.E) && canAttack)
+        if (Input.GetKeyDown(KeyCode.E) && canAttack && potionAmount > 0)
         {
+            potionAmount--;
+            potionDisplay.text = "x " + potionAmount;
             StartCoroutine(SplashPotion());
         }
 
