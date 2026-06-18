@@ -21,6 +21,26 @@ public abstract class BotMotor : MonoBehaviour
     public abstract void Move(Vector2 movementVector);
     public abstract IEnumerator Attack();
 
+    void Start()
+    {
+        int diff = DifficultyManager.Instance.difficulty;
+        
+        switch (diff)
+        {
+            case 1:
+            damage = 10;
+            break;
+            case 2:
+            damage = 20;
+
+            break;
+            default:
+            damage = 5;
+
+            break;
+        }
+
+    }
     private void OnDrawGizmos()
     {
         Gizmos.DrawWireSphere(attackPoint.position, attackRange);
